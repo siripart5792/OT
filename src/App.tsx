@@ -10,7 +10,8 @@ import * as XLSX from 'xlsx';
 import domtoimage from 'dom-to-image-more';
 import jsPDF from 'jspdf';
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const apiKey = import.meta.env.VITE_GEMINI_API_KEY || process.env.GEMINI_API_KEY;
+const ai = new GoogleGenAI({ apiKey: apiKey as string });
 
 interface OTRecord {
   name: string;
