@@ -1,0 +1,5 @@
+{
+  "name": "OT Summary Cross-tab",
+  "description": "Upload a PDF of overtime records and generate a cross-tabulation summary table of hours per employee per day.",
+  "requestFramePermissions": []
+}
